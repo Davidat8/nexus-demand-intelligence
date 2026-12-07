@@ -4,7 +4,7 @@
 > aggregated demand from the [KnightByrd AI Demand Exchange](https://nexus.knightbyrd.com/demand). Updated weekly. No PII:
 > clusters only, never raw submissions.
 
-_Last updated: 2026-11-30T18:00:38.364Z · 0 demand clusters · 0 total requests._
+_Last updated: 2026-12-07T18:00:38.318Z · 0 demand clusters · 0 total requests._
 
 ## Why this exists
 Most people build supply and hope demand shows up. Nexus flips it: people say what outcome they need and
